@@ -7,7 +7,7 @@ const ProgressBar = ({ name, level, delay = 0 }) => {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-50px" }}
       transition={{ duration: 0.5, delay }}
-      className="mb-6 last:mb-0"
+      className="mb-4 last:mb-0"
     >
       {/* Skill Name and Percentage */}
       <div className="flex justify-between items-center mb-2">

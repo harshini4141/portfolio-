@@ -40,6 +40,19 @@ const Timeline = ({ items }) => {
                   {item.date && (
                     <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">{item.date}</p>
                   )}
+                  {(item.cgpa || item.percentage) && (
+                    <div className={`flex ${index % 2 === 0 ? 'md:justify-end' : 'md:justify-start'} justify-start mb-3`}>
+                      <motion.div 
+                        whileHover={{ scale: 1.05 }}
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-primary/20 via-purple-500/20 to-secondary/20 border border-primary/30"
+                      >
+                        <span className="text-xl">🏆</span>
+                        <span className="font-bold text-primary dark:text-primary-light">
+                          {item.cgpa ? `CGPA: ${item.cgpa}` : `Percentage: ${item.percentage}`}
+                        </span>
+                      </motion.div>
+                    </div>
+                  )}
                   {item.description && (
                     <p className="text-gray-600 dark:text-gray-400">{item.description}</p>
                   )}

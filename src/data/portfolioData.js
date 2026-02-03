@@ -6,6 +6,16 @@ import EchoverseAdminImg from './Images/EchoverseAdmin.png'
 import EchoverseContentImg from './Images/EchoversecContent.png'
 import EchoverseHistoryImg from './Images/EchoverseHistory.png'
 
+// Import certificate images
+import CertificateEdunetImg from './Images/CertificateEdunet.jpeg'
+import CertificateNasscomImg from './Images/CertificateNasscom.jpeg'
+import CertificatePrepinstaPythonImg from './Images/CertificatePrepinstaPython.jpeg'
+import CertificatePrepinstaSqlImg from './Images/CertificatePrepinstaSql.jpeg'
+import CertificateIBMImg from './Images/CertificateIBM Career Management Essentials.jpeg'
+
+// Import extracurricular images
+import HackathonImg from './Images/Hackathon.jpeg'
+
 export const portfolioData = {
   about: {
     objective:
@@ -16,6 +26,7 @@ export const portfolioData = {
         title: "Bachelor of Technology in Computer Science",
         subtitle: "Teegala Krishna  Reddy Engineering College",
         date: "2022 - 2026",
+        cgpa: "8.81",
         description: "Pursuing B.Tech in Computer Science with focus on AI and software development.",
       },
       {
@@ -23,6 +34,7 @@ export const portfolioData = {
         title: "Intermediate (MPC)",
         subtitle: "Sri Gayatri Junior College",
         date: "2020 - 2022",
+        percentage: "84.0%",
         description: "Mathematics, Physics, and Chemistry with strong academic performance.",
       },
       {
@@ -30,6 +42,7 @@ export const portfolioData = {
         title: "SSC",
         subtitle: "Vignan High School",
         date: "2019 - 2020",
+        cgpa: "10.0",
         description: "Completed secondary education with excellent grades.",
       },
     ],
@@ -67,7 +80,6 @@ export const portfolioData = {
       items: [
         { name: "HTML", level: 85 },
         { name: "CSS", level: 80 },
-        { name: "React", level: 75 },
       ],
     },
     {
@@ -154,22 +166,38 @@ export const portfolioData = {
     {
       name: "EY GDS & AICTE Next Gen Employability Program",
       issuer: "EY & AICTE",
+      image: CertificateEdunetImg,
     },
     {
       name: "NASSCOM IT-ITES STEM Certification",
       issuer: "NASSCOM",
+      image: CertificateNasscomImg,
     },
     {
       name: "PrepInsta Python Certification",
       issuer: "PrepInsta",
+      image: CertificatePrepinstaPythonImg,
     },
     {
       name: "PrepInsta SQL Certification",
       issuer: "PrepInsta",
+      image: CertificatePrepinstaSqlImg,
     },
     {
       name: "IBM Career Management Essentials",
       issuer: "IBM",
+      image: CertificateIBMImg,
+    },
+  ],
+
+  extracurricular: [
+    {
+      icon: "🏆",
+      title: "Runner-up, CognitiveX-Smart intenz-Hackathon",
+      subtitle: "Hackathon Achievement",
+      date: "2025",
+      description: "Secured runner-up position in the CognitiveX-Smart intenz-Hackathon, demonstrating exceptional problem-solving skills and innovative thinking.",
+      image: HackathonImg,
     },
   ],
 
