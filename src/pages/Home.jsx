@@ -198,8 +198,8 @@ const Home = () => {
           <motion.a
             whileHover={{ scale: 1.05, y: -5 }}
             whileTap={{ scale: 0.95 }}
-            href="/resume.pdf"
-            download
+            href="/src/data/resume.pdf"
+            download="Nitturi_Harshini_Resume.pdf"
             className="flex items-center gap-2 px-6 py-3 rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600 dark:from-indigo-500 dark:to-purple-500 text-white hover:shadow-xl transition-all shadow-md focus:ring-2 focus:ring-indigo-400"
           >
             <FaDownload size={20} />
