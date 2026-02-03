@@ -1,3 +1,11 @@
+// Import project images
+import ImageRecognizationImg from './Images/ImageRecognization.jpeg'
+import ImageRecognizationChatbotImg from './Images/ImageRecognizationchatbot.jpeg'
+import EchoverseHomeImg from './Images/EchoverseHome.jpeg'
+import EchoverseAdminImg from './Images/EchoverseAdmin.png'
+import EchoverseContentImg from './Images/EchoversecContent.png'
+import EchoverseHistoryImg from './Images/EchoverseHistory.png'
+
 export const portfolioData = {
   about: {
     objective:
@@ -100,6 +108,7 @@ export const portfolioData = {
         "Flask backend for API handling",
         "Support for multiple image formats",
       ],
+      images: [ImageRecognizationImg, ImageRecognizationChatbotImg],
       github: "https://github.com/harshini-nitturi/image-chatbot",
     },
     {
@@ -119,6 +128,7 @@ export const portfolioData = {
         "Bookmarking and progress tracking",
         "Responsive design for all devices",
       ],
+      images: [EchoverseHomeImg, EchoverseAdminImg, EchoverseContentImg, EchoverseHistoryImg],
       github: "https://github.com/harshini-nitturi/echoverse",
     },
   ],

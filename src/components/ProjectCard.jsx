@@ -10,20 +10,30 @@ const ProjectCard = ({ project, onClick }) => {
       onClick={onClick}
     >
       {/* Project Image */}
-      <div className="relative h-48 bg-gradient-to-br from-primary via-purple-500 to-secondary flex items-center justify-center overflow-hidden">
+      <div className="relative h-48 overflow-hidden">
+        {project.images && project.images.length > 0 ? (
+          <img 
+            src={project.images[0]} 
+            alt={project.title}
+            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+          />
+        ) : (
+          <div className="h-full bg-gradient-to-br from-primary via-purple-500 to-secondary flex items-center justify-center">
+            <motion.div
+              className="text-white text-6xl"
+              whileHover={{ scale: 1.2, rotate: 5 }}
+              transition={{ duration: 0.3 }}
+            >
+              {project.icon || '🚀'}
+            </motion.div>
+          </div>
+        )}
         <motion.div
           className="absolute inset-0 bg-black/20"
           initial={{ opacity: 0 }}
           whileHover={{ opacity: 1 }}
           transition={{ duration: 0.3 }}
         />
-        <motion.div
-          className="text-white text-6xl z-10"
-          whileHover={{ scale: 1.2, rotate: 5 }}
-          transition={{ duration: 0.3 }}
-        >
-          {project.icon || '🚀'}
-        </motion.div>
       </div>
 
       {/* Project Details */}

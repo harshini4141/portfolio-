@@ -1,8 +1,11 @@
 import { motion, AnimatePresence } from 'framer-motion'
 import { HiX } from 'react-icons/hi'
 import { FaGithub } from 'react-icons/fa'
+import { useState } from 'react'
 
 const Modal = ({ isOpen, onClose, project }) => {
+  const [selectedImageIndex, setSelectedImageIndex] = useState(0)
+  
   if (!project) return null
 
   return (
@@ -59,7 +62,59 @@ const Modal = ({ isOpen, onClose, project }) => {
                 </motion.button>
               </div>
 
-              {/* Content */}
+              {/* CoProject Images Gallery */}
+                {project.images && project.images.length > 0 && (
+                  <motion.div
+                    initial={{ y: 20, opacity: 0 }}
+                    animate={{ y: 0, opacity: 1 }}
+                    transition={{ delay: 0.2 }}
+                  >
+                    <h3 className="text-xl font-semibold mb-3 flex items-center gap-2">
+                      <span className="text-2xl">🖼️</span>
+                      Project Screenshots
+                    </h3>
+                    
+                    {/* Main Image */}
+                    <div className="relative h-64 md:h-80 rounded-xl overflow-hidden mb-3 bg-gray-100 dark:bg-gray-800">
+                      <motion.img
+                        key={selectedImageIndex}
+                        initial={{ opacity: 0, scale: 0.95 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        transition={{ duration: 0.3 }}
+                        src={project.images[selectedImageIndex]}
+                        alt={`${project.title} - Screenshot ${selectedImageIndex + 1}`}
+                        className="w-full h-full object-contain"
+                      />
+                    </div>
+                    
+                    {/* Thumbnail Gallery */}
+                    {project.images.length > 1 && (
+                      <div className="flex gap-2 overflow-x-auto pb-2">
+                        {project.images.map((img, index) => (
+                          <motion.button
+                            key={index}
+                            whileHover={{ scale: 1.05 }}
+                            whileTap={{ scale: 0.95 }}
+                            onClick={() => setSelectedImageIndex(index)}
+                            className={`flex-shrink-0 w-20 h-20 rounded-lg overflow-hidden border-2 transition-all ${
+                              selectedImageIndex === index
+                                ? 'border-primary shadow-lg'
+                                : 'border-gray-300 dark:border-gray-700 opacity-60 hover:opacity-100'
+                            }`}
+                          >
+                            <img
+                              src={img}
+                              alt={`Thumbnail ${index + 1}`}
+                              className="w-full h-full object-cover"
+                            />
+                          </motion.button>
+                        ))}
+                      </div>
+                    )}
+                  </motion.div>
+                )}
+
+                {/* ntent */}
               <div className="p-6 space-y-6">
                 {/* Tech Stack */}
                 <motion.div

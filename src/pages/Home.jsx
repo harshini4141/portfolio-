@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import { TypeAnimation } from 'react-type-animation'
 import { FaLinkedin, FaGithub, FaDownload } from 'react-icons/fa'
 import ParticleBackground from '../components/ParticleBackground'
+import ProfileImg from '../data/Images/Profile.jpeg'
 
 const Home = () => {
   const containerVariants = {
@@ -96,9 +97,11 @@ const Home = () => {
               className="absolute inset-0 rounded-full bg-gradient-to-r from-primary via-purple-500 to-secondary blur-xl"
             />
             <div className="relative w-48 h-48 rounded-full bg-gradient-to-br from-primary via-purple-500 to-secondary p-1 shadow-2xl">
-              <div className="w-full h-full rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-6xl">
-                👩‍💻
-              </div>
+              <img 
+                src={ProfileImg} 
+                alt="Nitturi Harshini" 
+                className="w-full h-full rounded-full object-cover"
+              />
             </div>
           </motion.div>
         </motion.div>
