@@ -174,9 +174,9 @@ export const portfolioData = {
   ],
 
   contact: {
-    email: "harshini.nitturi@example.com",
-    linkedin: "https://www.linkedin.com/in/harshini-nitturi",
-    github: "https://github.com/harshini-nitturi",
-    hackerrank: "https://www.hackerrank.com/harshini_nitturi",
+    email: "nitturiharshini@gmail.com",
+    linkedin: "https://www.linkedin.com/in/harshini-nitturi/",
+    github: "https://github.com/harshini4141",
+    hackerrank: "https://www.hackerrank.com/profile/nitturiharshini",
   },
 }
