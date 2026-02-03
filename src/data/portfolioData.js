@@ -14,7 +14,7 @@ import CertificatePrepinstaSqlImg from './Images/CertificatePrepinstaSql.jpeg'
 import CertificateIBMImg from './Images/CertificateIBM Career Management Essentials.jpeg'
 
 // Import extracurricular images
-import HackathonImg from './Images/Hackathon.jpeg'
+import HackathonImg from './Images/Hachathonimage.png'
 
 export const portfolioData = {
   about: {

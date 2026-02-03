@@ -1,7 +1,8 @@
 import { motion } from 'framer-motion'
-import { useEffect, useState } from 'react'
+import { useEffect, useState, memo } from 'react'
+import PropTypes from 'prop-types'
 
-const SkillBar = ({ skill, level, delay = 0 }) => {
+const SkillBar = memo(({ skill, level, delay = 0 }) => {
   const [width, setWidth] = useState(0)
 
   useEffect(() => {
@@ -15,9 +16,16 @@ const SkillBar = ({ skill, level, delay = 0 }) => {
     <div className="mb-6">
       <div className="flex justify-between mb-2">
         <span className="font-medium">{skill}</span>
-        <span className="text-gray-600 dark:text-gray-400">{level}%</span>
+        <span className="text-gray-600 dark:text-gray-400" aria-label={`Skill level: ${level}%`}>{level}%</span>
       </div>
-      <div className="h-3 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden relative">
+      <div 
+        className="h-3 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden relative"
+        role="progressbar"
+        aria-valuenow={level}
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-label={`${skill} proficiency`}
+      >
         <motion.div
           initial={{ width: 0 }}
           animate={{ width: `${width}%` }}
@@ -40,6 +48,14 @@ const SkillBar = ({ skill, level, delay = 0 }) => {
       </div>
     </div>
   )
+})
+
+SkillBar.displayName = 'SkillBar'
+
+SkillBar.propTypes = {
+  skill: PropTypes.string.isRequired,
+  level: PropTypes.number.isRequired,
+  delay: PropTypes.number
 }
 
 export default SkillBar

@@ -3,6 +3,7 @@ import { TypeAnimation } from 'react-type-animation'
 import { FaLinkedin, FaGithub, FaDownload } from 'react-icons/fa'
 import ParticleBackground from '../components/ParticleBackground'
 import ProfileImg from '../data/Images/Profile.jpeg'
+import SEO from '../components/SEO'
 
 const Home = () => {
   const containerVariants = {
@@ -28,7 +29,14 @@ const Home = () => {
   }
 
   return (
-    <div className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <>
+      <SEO 
+        title="Nitturi Harshini - AI Enthusiast & Full Stack Developer"
+        description="Computer Science student specializing in AI, Python development, and React. Passionate about prompt engineering and building innovative solutions."
+        keywords="Nitturi Harshini, AI Developer, Python Developer, React Developer, Prompt Engineering, Full Stack Developer"
+        pathname="/"
+      />
+      <div className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Particle Background */}
       <ParticleBackground />
       
@@ -224,6 +232,7 @@ const Home = () => {
         </motion.div>
       </motion.div>
     </div>
+    </>
   )
 }
 

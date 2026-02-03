@@ -1,7 +1,9 @@
 import { motion } from 'framer-motion'
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa'
+import { memo } from 'react'
+import PropTypes from 'prop-types'
 
-const ProjectCard = ({ project, onClick }) => {
+const ProjectCard = memo(({ project, onClick }) => {
   return (
     <motion.div
       whileHover={{ y: -10, scale: 1.02 }}
@@ -14,7 +16,8 @@ const ProjectCard = ({ project, onClick }) => {
         {project.images && project.images.length > 0 ? (
           <img 
             src={project.images[0]} 
-            alt={project.title}
+            alt={`Screenshot of ${project.title} project`}
+            loading="lazy"
             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
           />
         ) : (
@@ -79,14 +82,29 @@ const ProjectCard = ({ project, onClick }) => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             className="flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-white hover:bg-primary-dark transition-colors"
+            aria-label={`View details for ${project.title}`}
           >
-            <FaExternalLinkAlt />
+            <FaExternalLinkAlt aria-hidden="true" />
             <span>View Details</span>
           </motion.button>
         </div>
       </div>
     </motion.div>
   )
+})
+
+ProjectCard.displayName = 'ProjectCard'
+
+ProjectCard.propTypes = {
+  project: PropTypes.shape({
+    title: PropTypes.string.isRequired,
+    icon: PropTypes.string,
+    tech: PropTypes.arrayOf(PropTypes.string).isRequired,
+    description: PropTypes.string.isRequired,
+    images: PropTypes.arrayOf(PropTypes.string),
+    github: PropTypes.string,
+  }).isRequired,
+  onClick: PropTypes.func.isRequired,
 }
 
 export default ProjectCard

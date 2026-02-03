@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import { FaEnvelope, FaLinkedin, FaGithub } from 'react-icons/fa'
 import { SiHackerrank } from 'react-icons/si'
 import { portfolioData } from '../data/portfolioData'
+import SEO from '../components/SEO'
 
 const Contact = () => {
   const containerVariants = {
@@ -57,7 +58,14 @@ const Contact = () => {
   ]
 
   return (
-    <div className="min-h-screen py-20">
+    <>
+      <SEO 
+        title="Contact - Nitturi Harshini | Get In Touch"
+        description="Get in touch with Nitturi Harshini for collaboration opportunities, projects, or just to connect. Available on LinkedIn, GitHub, and email."
+        keywords="Contact Nitturi Harshini, AI Developer Contact, Python Developer, Collaboration"
+        pathname="/#contact"
+      />
+      <div className="min-h-screen py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           variants={containerVariants}
@@ -86,6 +94,7 @@ const Contact = () => {
                 href={method.href}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label={`Contact via ${method.label}`}
                 className="glass-light dark:glass-dark rounded-xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 relative overflow-hidden group"
               >
                 {/* Animated background gradient */}
@@ -127,6 +136,7 @@ const Contact = () => {
         </motion.div>
       </div>
     </div>
+    </>
   )
 }
 
