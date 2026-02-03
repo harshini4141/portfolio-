@@ -26,7 +26,7 @@ const Experience = () => {
   }
 
   return (
-    <div className="min-h-screen py-20">
+    <div className="min-h-screen py-20 bg-gray-50 dark:bg-gray-950">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           variants={containerVariants}
@@ -65,7 +65,7 @@ const Experience = () => {
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.2 }}
                   whileHover={{ scale: 1.03, y: -5 }}
-                  className="glass-light dark:glass-dark rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative group"
+                  className="glass-light dark:bg-gray-900/60 dark:border-gray-700 dark:backdrop-blur-xl rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative group"
                 >
                   {/* Activity Image */}
                   {activity.image && (

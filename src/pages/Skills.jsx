@@ -4,8 +4,8 @@ import { portfolioData } from '../data/portfolioData'
 
 const Skills = () => {
   return (
-    <div className="min-h-screen py-20 relative overflow-hidden">
-      {/* Animated Background decoration */}
+    <div className="min-h-screen py-20 relative overflow-hidden bg-gray-50 dark:bg-gray-950">
+
       <motion.div 
         animate={{
           scale: [1, 1.2, 1],

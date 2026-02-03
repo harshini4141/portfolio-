@@ -10,7 +10,7 @@ const NotFound = () => {
         title="404 - Page Not Found | Nitturi Harshini"
         description="The page you're looking for doesn't exist."
       />
-      <div className="min-h-screen flex items-center justify-center bg-gray-50 dark:bg-gray-900 px-4">
+      <div className="min-h-screen flex items-center justify-center bg-gray-50 dark:bg-gray-950 px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -82,7 +82,7 @@ const NotFound = () => {
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
               onClick={() => window.history.back()}
-              className="px-6 py-3 bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white rounded-lg font-semibold shadow-lg hover:shadow-xl transition-all"
+              className="px-6 py-3 bg-gray-200 text-gray-800 dark:bg-gray-800 dark:text-gray-200 dark:border dark:border-gray-700 rounded-lg font-semibold shadow-md hover:shadow-xl transition-all"
             >
               Go Back
             </motion.button>

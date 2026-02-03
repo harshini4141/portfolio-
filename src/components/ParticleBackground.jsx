@@ -56,7 +56,7 @@ const ParticleBackground = () => {
           color: theme === 'dark' ? "#60a5fa" : "#3b82f6",
           distance: 150,
           enable: true,
-          opacity: 0.5,
+          opacity: theme === 'dark' ? 0.25 : 0.5,
           width: 1,
         },
         move: {
@@ -73,10 +73,10 @@ const ParticleBackground = () => {
           density: {
             enable: true,
           },
-          value: 80,
+          value: theme === 'dark' ? 60 : 80,
         },
         opacity: {
-          value: 0.5,
+          value: theme === 'dark' ? 0.25 : 0.5,
         },
         shape: {
           type: "circle",

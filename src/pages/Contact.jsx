@@ -65,7 +65,7 @@ const Contact = () => {
         keywords="Contact Nitturi Harshini, AI Developer Contact, Python Developer, Collaboration"
         pathname="/#contact"
       />
-      <div className="min-h-screen py-20">
+      <div className="min-h-screen py-20 bg-gray-50 dark:bg-gray-950">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           variants={containerVariants}
@@ -95,7 +95,7 @@ const Contact = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Contact via ${method.label}`}
-                className="glass-light dark:glass-dark rounded-xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 relative overflow-hidden group"
+                className="glass-light dark:bg-gray-900/60 dark:border-gray-700 dark:backdrop-blur-xl rounded-xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 relative overflow-hidden group"
               >
                 {/* Animated background gradient */}
                 <motion.div
@@ -127,7 +127,7 @@ const Contact = () => {
           {/* Additional Message */}
           <motion.div
             variants={itemVariants}
-            className="mt-16 text-center glass-light dark:glass-dark rounded-2xl p-8 max-w-2xl mx-auto"
+            className="mt-16 text-center glass-light dark:bg-gray-900/60 dark:border-gray-700 dark:backdrop-blur-xl rounded-2xl p-8 max-w-2xl mx-auto"
           >
             <p className="text-lg text-gray-600 dark:text-gray-400">
               I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Let's create something amazing together!

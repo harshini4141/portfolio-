@@ -121,7 +121,7 @@ export const portfolioData = {
         "Support for multiple image formats",
       ],
       images: [ImageRecognizationImg, ImageRecognizationChatbotImg],
-      github: "https://github.com/harshini-nitturi/image-chatbot",
+      github: "https://github.com/harshini4141/Ai-Image-recog-chatBot",
     },
     {
       title: "EchoVerse",
@@ -141,7 +141,7 @@ export const portfolioData = {
         "Responsive design for all devices",
       ],
       images: [EchoverseHomeImg, EchoverseAdminImg, EchoverseContentImg, EchoverseHistoryImg],
-      github: "https://github.com/harshini-nitturi/echoverse",
+      github: "https://github.com/harshini4141/Echo_Verse-",
     },
   ],
 

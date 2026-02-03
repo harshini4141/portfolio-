@@ -36,9 +36,12 @@ const Home = () => {
         keywords="Nitturi Harshini, AI Developer, Python Developer, React Developer, Prompt Engineering, Full Stack Developer"
         pathname="/"
       />
-      <div className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <div className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gray-50 dark:bg-gray-950">
       {/* Particle Background */}
       <ParticleBackground />
+      
+      {/* Dark Mode Gradient Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/60 dark:block hidden pointer-events-none" />
       
       {/* Animated Background Shapes */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -128,7 +131,7 @@ const Home = () => {
               repeat: Infinity,
               repeatType: 'reverse',
             }}
-            className="bg-gradient-to-r from-primary via-purple-500 to-secondary bg-clip-text text-transparent bg-[length:200%_auto]"
+            className="bg-gradient-to-r from-primary via-purple-500 to-secondary dark:from-blue-400 dark:via-purple-400 dark:to-pink-400 bg-clip-text text-transparent bg-[length:200%_auto] drop-shadow-md"
           >
             Nitturi Harshini
           </motion.span>
@@ -151,14 +154,14 @@ const Home = () => {
             wrapper="span"
             speed={50}
             repeat={Infinity}
-            className="text-primary"
+            className="text-primary dark:text-indigo-400"
           />
         </motion.div>
 
         {/* Introduction */}
         <motion.p
           variants={itemVariants}
-          className="text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto"
+          className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto drop-shadow-md"
         >
           Computer Science student passionate about artificial intelligence, prompt engineering, and building innovative web applications.
         </motion.p>
@@ -174,7 +177,7 @@ const Home = () => {
             href="https://www.linkedin.com/in/harshini-nitturi"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 px-6 py-3 rounded-lg bg-blue-600 text-white hover:bg-blue-700 transition-colors shadow-lg"
+            className="flex items-center gap-2 px-6 py-3 rounded-lg bg-blue-600 text-white hover:bg-blue-500 transition-colors shadow-md focus:ring-2 focus:ring-blue-400"
           >
             <FaLinkedin size={20} />
             <span>LinkedIn</span>
@@ -183,10 +186,10 @@ const Home = () => {
           <motion.a
             whileHover={{ scale: 1.05, y: -5 }}
             whileTap={{ scale: 0.95 }}
-            href="https://github.com/harshini-nitturi"
+            href="https://github.com/harshini4141"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 px-6 py-3 rounded-lg bg-gray-800 dark:bg-gray-700 text-white hover:bg-gray-900 dark:hover:bg-gray-600 transition-colors shadow-lg"
+            className="flex items-center gap-2 px-6 py-3 rounded-lg bg-gray-800 dark:bg-gray-700 text-white hover:bg-gray-700 dark:hover:bg-gray-600 transition-colors shadow-md border border-gray-700 focus:ring-2 focus:ring-gray-400"
           >
             <FaGithub size={20} />
             <span>GitHub</span>
@@ -197,7 +200,7 @@ const Home = () => {
             whileTap={{ scale: 0.95 }}
             href="/resume.pdf"
             download
-            className="flex items-center gap-2 px-6 py-3 rounded-lg bg-gradient-to-r from-primary to-secondary text-white hover:shadow-xl transition-all shadow-lg"
+            className="flex items-center gap-2 px-6 py-3 rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600 dark:from-indigo-500 dark:to-purple-500 text-white hover:shadow-xl transition-all shadow-md focus:ring-2 focus:ring-indigo-400"
           >
             <FaDownload size={20} />
             <span>Download Resume</span>

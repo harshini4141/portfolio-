@@ -23,7 +23,7 @@ const Timeline = ({ items }) => {
             <div className={`w-full md:w-5/12 ${index % 2 === 0 ? 'md:text-right md:pr-8' : 'md:text-left md:pl-8'}`}>
               <motion.div
                 whileHover={{ scale: 1.05, y: -5 }}
-                className="glass-light dark:glass-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 relative overflow-hidden group"
+                className="glass-light dark:bg-gray-900/60 dark:border-gray-700 dark:backdrop-blur-xl p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 relative overflow-hidden group"
               >
                 {/* Hover gradient effect */}
                 <motion.div
@@ -38,7 +38,7 @@ const Timeline = ({ items }) => {
                     <p className="text-primary font-semibold mb-2">{item.subtitle}</p>
                   )}
                   {item.date && (
-                    <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">{item.date}</p>
+                    <p className="text-sm text-gray-600 dark:text-gray-300 mb-3">{item.date}</p>
                   )}
                   {(item.cgpa || item.percentage) && (
                     <div className={`flex ${index % 2 === 0 ? 'md:justify-end' : 'md:justify-start'} justify-start mb-3`}>
@@ -54,7 +54,7 @@ const Timeline = ({ items }) => {
                     </div>
                   )}
                   {item.description && (
-                    <p className="text-gray-600 dark:text-gray-400">{item.description}</p>
+                    <p className="text-gray-600 dark:text-gray-300">{item.description}</p>
                   )}
                   {item.points && (
                     <ul className={`mt-3 space-y-1 ${index % 2 === 0 ? 'md:text-right' : 'text-left'}`}>

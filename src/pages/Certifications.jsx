@@ -28,7 +28,7 @@ const Certifications = () => {
   }
 
   return (
-    <div className="min-h-screen py-20 relative overflow-hidden">
+    <div className="min-h-screen py-20 relative overflow-hidden bg-gray-50 dark:bg-gray-950">
       {/* Background decoration */}
       <div className="absolute top-0 left-1/4 w-96 h-96 bg-gradient-to-br from-yellow-500/10 to-orange-500/10 rounded-full blur-3xl" />
       
@@ -55,7 +55,7 @@ const Certifications = () => {
               <motion.div
                 key={index}
                 onClick={() => cert.image && setSelectedCert(cert)}
-                className={`glass-light dark:glass-dark rounded-xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 relative overflow-hidden group ${cert.image ? 'cursor-pointer' : ''}`}
+                className={`glass-light dark:bg-gray-900/60 dark:border-gray-700 dark:backdrop-blur-xl rounded-xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 relative overflow-hidden group ${cert.image ? 'cursor-pointer' : ''}`}
               >
                 {/* Certificate Image */}
                 {cert.image && (

@@ -63,7 +63,7 @@ const Navbar = () => {
       animate={{ y: 0 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled 
-          ? 'glass-light dark:glass-dark shadow-2xl' 
+          ? 'glass-light dark:bg-gray-900/70 dark:backdrop-blur-md dark:border-b dark:border-white/10 shadow-2xl' 
           : 'bg-transparent'
       }`}
     >
@@ -72,11 +72,11 @@ const Navbar = () => {
           {/* Logo */}
           <button 
             onClick={() => scrollToSection('home')} 
-            className="flex items-center focus:outline-none"
+            className="flex items-center focus:outline-none group"
           >
             <motion.span
               whileHover={{ scale: 1.05 }}
-              className="text-xl font-bold bg-gradient-to-r from-primary via-purple-500 to-secondary bg-clip-text text-transparent"
+              className="text-xl font-bold bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 dark:from-blue-400 dark:via-purple-400 dark:to-pink-400 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(147,51,234,0.5)] dark:drop-shadow-[0_0_20px_rgba(168,85,247,0.8)]"
             >
               Nitturi Harshini
             </motion.span>
@@ -94,8 +94,8 @@ const Navbar = () => {
                   whileTap={{ scale: 0.95 }}
                   className={`px-4 py-2 rounded-lg transition-all duration-300 ${
                     isActive(link.path)
-                      ? 'bg-gradient-to-r from-primary to-secondary text-white shadow-lg'
-                      : 'hover:bg-white/50 dark:hover:bg-gray-700/50'
+                      ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-md font-semibold'
+                      : 'text-gray-700 dark:text-gray-300 hover:bg-white/50 dark:hover:bg-gray-700/50 hover:text-gray-900 dark:hover:text-white'
                   }`}
                 >
                   {link.name}

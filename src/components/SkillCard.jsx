@@ -20,7 +20,7 @@ const SkillCard = ({ category, icon, items, index = 0 }) => {
       className="group relative"
     >
       {/* Glass Card */}
-      <div className="relative h-full backdrop-blur-xl bg-white/70 dark:bg-gray-800/70 rounded-2xl p-6 md:p-8 border border-white/20 dark:border-gray-700/30 shadow-xl hover:shadow-2xl transition-all duration-300">
+      <div className="relative h-full backdrop-blur-xl bg-white/70 dark:bg-gray-900/60 rounded-2xl p-6 md:p-8 border border-gray-200 dark:border-gray-700 shadow-xl hover:shadow-2xl transition-all duration-300">
         
         {/* Gradient Border Effect */}
         <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/20 via-purple-500/20 to-secondary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10 blur-xl" />
@@ -46,7 +46,7 @@ const SkillCard = ({ category, icon, items, index = 0 }) => {
           </motion.div>
           
           {/* Category Title */}
-          <h3 className="text-xl md:text-2xl font-bold bg-gradient-to-r from-gray-800 via-gray-700 to-gray-800 dark:from-white dark:via-gray-200 dark:to-white bg-clip-text text-transparent">
+          <h3 className="text-xl md:text-2xl font-bold text-gray-900 dark:text-gray-100">
             {category}
           </h3>
         </motion.div>

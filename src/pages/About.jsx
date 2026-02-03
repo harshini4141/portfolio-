@@ -26,7 +26,7 @@ const About = () => {
   }
 
   return (
-    <div className="min-h-screen py-20">
+    <div className="min-h-screen py-20 bg-gray-50 dark:bg-gray-950">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           variants={containerVariants}
@@ -44,7 +44,7 @@ const About = () => {
           {/* Career Objective */}
           <motion.div
             variants={itemVariants}
-            className="glass-light dark:glass-dark rounded-2xl p-8 mb-12 shadow-lg hover:shadow-2xl transition-all duration-300 relative overflow-hidden group"
+            className="glass-light dark:bg-gray-900/60 dark:border-gray-700 dark:backdrop-blur-xl rounded-2xl p-8 mb-12 shadow-lg hover:shadow-2xl transition-all duration-300 relative overflow-hidden group"
           >
             {/* Animated gradient background */}
             <motion.div
@@ -59,7 +59,7 @@ const About = () => {
               className="absolute inset-0 bg-gradient-to-r from-primary/5 via-purple-500/5 to-secondary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-[length:200%_auto]"
             />
             <div className="relative z-10">
-              <h2 className="text-3xl font-bold mb-4 flex items-center gap-3">
+              <h2 className="text-3xl font-bold mb-4 flex items-center gap-3 text-gray-900 dark:text-gray-100">
                 <motion.span
                   animate={{ rotate: [0, 10, -10, 0] }}
                   transition={{ duration: 2, repeat: Infinity, repeatDelay: 3 }}
@@ -69,7 +69,7 @@ const About = () => {
                 </motion.span>
                 Career Objective
               </h2>
-              <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
+              <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
                 {portfolioData.about.objective}
               </p>
             </div>

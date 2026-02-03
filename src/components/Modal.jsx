@@ -28,10 +28,10 @@ const Modal = ({ isOpen, onClose, project }) => {
               animate={{ scale: 1, opacity: 1, y: 0 }}
               exit={{ scale: 0.8, opacity: 0, y: 50 }}
               transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-              className="glass-light dark:glass-dark rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border-2 border-white/20 dark:border-gray-700/30"
+              className="glass-light dark:bg-gray-900/95 dark:border-gray-700 dark:backdrop-blur-xl rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border-2 border-gray-200 dark:border-gray-700"
             >
               {/* Header with gradient */}
-              <div className="sticky top-0 glass-light dark:glass-dark p-6 flex items-center justify-between border-b border-gray-200/50 dark:border-gray-700/50 z-10">
+              <div className="sticky top-0 glass-light dark:bg-gray-900/95 dark:border-gray-700 dark:backdrop-blur-xl p-6 flex items-center justify-between border-b border-gray-200/50 dark:border-gray-700/50 z-10">
                 <motion.h2
                   initial={{ x: -20, opacity: 0 }}
                   animate={{ x: 0, opacity: 1 }}
@@ -69,7 +69,7 @@ const Modal = ({ isOpen, onClose, project }) => {
                     animate={{ y: 0, opacity: 1 }}
                     transition={{ delay: 0.2 }}
                   >
-                    <h3 className="text-xl font-semibold mb-3 flex items-center gap-2">
+                    <h3 className="text-xl font-semibold mb-3 flex items-center gap-2 text-gray-900 dark:text-gray-100">
                       <span className="text-2xl">🖼️</span>
                       Project Screenshots
                     </h3>

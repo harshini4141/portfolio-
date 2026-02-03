@@ -35,8 +35,8 @@ const Projects = () => {
   }
 
   return (
-    <div className="min-h-screen py-20 relative overflow-hidden">
-      {/* Background decoration */}
+    <div className="min-h-screen py-20 relative overflow-hidden bg-gray-50 dark:bg-gray-950">
+
       <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 rounded-full blur-3xl" />
       <div className="absolute bottom-20 right-10 w-72 h-72 bg-gradient-to-tr from-purple-500/10 to-pink-500/10 rounded-full blur-3xl" />
       

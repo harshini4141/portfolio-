@@ -37,7 +37,7 @@ const ProgressBar = ({ name, level, delay = 0 }) => {
       </div>
 
       {/* Progress Bar Container */}
-      <div className="relative h-3 bg-gray-200/50 dark:bg-gray-700/50 rounded-full overflow-hidden backdrop-blur-sm">
+      <div className="relative h-3 bg-gray-200/50 dark:bg-gray-800 rounded-full overflow-hidden backdrop-blur-sm">
         {/* Animated Fill */}
         <motion.div
           initial={{ width: 0 }}
@@ -48,7 +48,7 @@ const ProgressBar = ({ name, level, delay = 0 }) => {
             delay: delay + 0.2,
             ease: [0.43, 0.13, 0.23, 0.96]
           }}
-          className="absolute top-0 left-0 h-full bg-gradient-to-r from-primary via-purple-500 to-secondary rounded-full"
+          className="absolute top-0 left-0 h-full bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-full"
           style={{
             boxShadow: '0 0 20px rgba(139, 92, 246, 0.5)'
           }}
